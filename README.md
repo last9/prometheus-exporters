@@ -27,6 +27,8 @@ This repository contains a curated list of standard Prometheus exporters for var
 | Blackbox Exporter | [prometheus/blackbox_exporter](https://github.com/prometheus/blackbox_exporter) | Probing of HTTP/HTTPS, DNS, TCP and ICMP endpoints |
 | Kafka Exporter |  [danielqsj/kafka_exporter](https://github.com/danielqsj/kafka_exporter) | Kafka metrics |
 | PHP-FPM Exporter | [hipages/php-fpm exporter](https://github.com/hipages/php-fpm_exporter) | PHP-FPM metrics |
+| NVIDIA GPUs | [NVIDIA DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) | NVIDIA GPU hardware metrics via DCGM |
+| Multi-vendor GPUs (NVIDIA, AMD, Intel Gaudi) | [l9gpu](https://github.com/last9/gpu-telemetry) | OpenTelemetry GPU telemetry with Kubernetes pod and Slurm job attribution; exports to Prometheus via OTel Collector |
 
 
 ### Guide
